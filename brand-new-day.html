@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Explore the Spider-Man: Brand New Day hub with movie details, confirmed updates and announcements.">
+
+  <title>Brand New Day | Spider-Verse Central</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="countdown.js" defer></script>
+</head>
+
+<body>
+  <div class="web-background" aria-hidden="true"></div>
+  <div class="background-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Spider-Verse Central home">
+      <span class="brand-icon">🕷️</span>
+      <span>SPIDER<span class="brand-red">VERSE</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-navigation" id="main-navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link active" href="brand-new-day.html">Brand New Day</a>
+      <a class="nav-link" href="news.html">News</a>
+      <a class="nav-link" href="characters.html">Characters</a>
+      <a class="nav-link" href="theories.html">Fan Theories</a>
+      <a class="nav-link" href="movies.html">Movies</a>
+      <a class="nav-link" href="gallery.html">Gallery</a>
+      <a class="nav-link" href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">THE NEXT CHAPTER BEGINS</p>
+      <h1>SPIDER-MAN:<br><span class="text-red">BRAND NEW DAY</span></h1>
+      <p class="hero-description">
+        A new chapter. A new beginning. Explore the dedicated movie hub.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#movie-details">EXPLORE THE MOVIE</a>
+        <a class="btn btn-outline" href="news.html">LATEST UPDATES</a>
+      </div>
+    </section>
+
+    <section class="section" id="movie-details">
+      <div class="section-heading">
+        <p class="eyebrow">MOVIE DATABASE</p>
+        <h2>THE MOVIE <span class="text-red">FILE</span></h2>
+        <p>Known information, clearly separated from speculation.</p>
+      </div>
+
+      <div class="info-grid">
+        <article class="info-card">
+          <span class="info-label">MOVIE</span>
+          <h3>Spider-Man: Brand New Day</h3>
+        </article>
+
+        <article class="info-card">
+          <span class="info-label">MAIN CHARACTER</span>
+          <h3>Peter Parker / Spider-Man</h3>
+        </article>
+
+        <article class="info-card">
+          <span class="info-label">UNIVERSE</span>
+          <h3>Marvel Cinematic Universe</h3>
+        </article>
+
+        <article class="info-card">
+          <span class="info-label">RELEASE INFORMATION</span>
+          <h3>Check official announcements</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="section countdown-section">
+      <div class="section-heading">
+        <p class="eyebrow">THE WAITING GAME</p>
+        <h2>RELEASE <span class="text-red">COUNTDOWN</span></h2>
+        <p id="countdown-message" aria-live="polite">
+          Release date countdown will appear when an official date is configured.
+        </p>
+      </div>
+
+      <div class="countdown-grid" id="countdown" aria-live="polite">
+        <div class="countdown-box">
+          <strong>--</strong>
+          <span>DAYS</span>
+        </div>
+        <div class="countdown-box">
+          <strong>--</strong>
+          <span>HOURS</span>
+        </div>
+        <div class="countdown-box">
+          <strong>--</strong>
+          <span>MINUTES</span>
+        </div>
+        <div class="countdown-box">
+          <strong>--</strong>
+          <span>SECONDS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORE MORE</p>
+        <h2>BEYOND THE <span class="text-red">MOVIE</span></h2>
+      </div>
+
+      <div class="hub-grid">
+        <a class="hub-card" href="characters.html">
+          <span class="hub-icon">🕷️</span>
+          <h3>CHARACTERS</h3>
+          <p>Explore heroes and villains.</p>
+          <span class="card-link">EXPLORE ↗</span>
+        </a>
+
+        <a class="hub-card" href="theories.html">
+          <span class="hub-icon">🧠</span>
+          <h3>FAN THEORIES</h3>
+          <p>Discover ideas and possibilities.</p>
+          <span class="card-link">EXPLORE ↗</span>
+        </a>
+
+        <a class="hub-card" href="movies.html">
+          <span class="hub-icon">🎬</span>
+          <h3>MOVIE UNIVERSE</h3>
+          <p>Explore other Spider-Man films.</p>
+          <span class="card-link">EXPLORE ↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">SPIDER<span class="brand-red">VERSE</span> CENTRAL</a>
+    <p>A fan-made project. Not affiliated with Marvel or Sony Pictures.</p>
+    <p class="copyright">© 2026 Spider-Verse Central. All rights reserved.</p>
+  </footer>
+</body>
+</html>
