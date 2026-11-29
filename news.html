@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Explore Spider-Man universe news, movie announcements and verified updates.">
+
+  <title>Universe News | Spider-Verse Central</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="news.js" defer></script>
+</head>
+
+<body>
+  <div class="web-background" aria-hidden="true"></div>
+  <div class="background-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Spider-Verse Central home">
+      <span class="brand-icon">🕷️</span>
+      <span>SPIDER<span class="brand-red">VERSE</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-navigation" id="main-navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="brand-new-day.html">Brand New Day</a>
+      <a class="nav-link active" href="news.html">News</a>
+      <a class="nav-link" href="characters.html">Characters</a>
+      <a class="nav-link" href="theories.html">Fan Theories</a>
+      <a class="nav-link" href="movies.html">Movies</a>
+      <a class="nav-link" href="gallery.html">Gallery</a>
+      <a class="nav-link" href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">TRANSMISSION FROM THE MULTIVERSE</p>
+      <h1>UNIVERSE <span class="text-red">NEWS</span></h1>
+      <p class="hero-description">
+        Movie announcements, official updates and stories from across the Spider-Verse.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">THE DAILY SIGNAL</p>
+        <h2>NEWS <span class="text-red">FEED</span></h2>
+        <p>Only publish a story when its source can be checked.</p>
+      </div>
+
+      <div class="news-toolbar">
+        <span class="news-status">
+          <span class="status-dot"></span>
+          NEWS FEED
+        </span>
+        <button class="btn btn-outline" id="refresh-news" type="button">
+          REFRESH
+        </button>
+      </div>
+
+      <div class="news-grid" id="news-feed" aria-live="polite">
+        <article class="news-card news-empty">
+          <span class="hub-icon">📡</span>
+          <h3>NO LIVE STORIES CONNECTED</h3>
+          <p>
+            This news section is ready for a verified news source.
+            Live automatic updates will appear after a news API or backend
+            is connected.
+          </p>
+        </article>
+      </div>
+
+      <p class="news-disclaimer">
+        News is not automatically updated until a reliable data source is configured.
+        Unverified rumours will not be presented as confirmed facts.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORE THE NETWORK</p>
+        <h2>MORE FROM THE <span class="text-red">VERSE</span></h2>
+      </div>
+
+      <div class="hub-grid">
+        <a class="hub-card" href="brand-new-day.html">
+          <span class="hub-icon">🕸️</span>
+          <h3>BRAND NEW DAY</h3>
+          <p>Explore the next Spider-Man chapter.</p>
+          <span class="card-link">EXPLORE ↗</span>
+        </a>
+
+        <a class="hub-card" href="movies.html">
+          <span class="hub-icon">🎬</span>
+          <h3>MOVIES</h3>
+          <p>Explore Spider-Man films.</p>
+          <span class="card-link">EXPLORE ↗</span>
+        </a>
+
+        <a class="hub-card" href="theories.html">
+          <span class="hub-icon">🧠</span>
+          <h3>FAN THEORIES</h3>
+          <p>Explore fan ideas and speculation.</p>
+          <span class="card-link">EXPLORE ↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">SPIDER<span class="brand-red">VERSE</span> CENTRAL</a>
+    <p>A fan-made project. Not affiliated with Marvel or Sony Pictures.</p>
+    <p class="copyright">© 2026 Spider-Verse Central. All rights reserved.</p>
+  </footer>
+</body>
+</html>
